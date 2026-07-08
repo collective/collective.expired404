@@ -1,10 +1,17 @@
 # collective.expired404
 
-A new addon for Plone
+An addon that when installed returns 404 Not Found for items that are expired.
 
-## Features
+## Why?
 
-TODO: List our awesome features
+In Plone all content types have effective and expiration dates.
+
+Adjusting them makes that contents are available in searches, navigation, sitemaps, etc.
+
+But this does not make the items unavailable on the site if the effective date has not yet arrived or the expiration date is passed.
+
+With this product, we add a viewlet that checks whether the current item is effective (the current date is between the effective and expiration dates), and if it is not returns a 404 Not Found error.
+
 
 ## Installation
 
@@ -14,11 +21,7 @@ Install collective.expired404 with `pip`:
 pip install collective.expired404
 ```
 
-And to create the Plone site:
-
-```shell
-make create-site
-```
+Install it through the Plone Control Panel
 
 ## Contribute
 
