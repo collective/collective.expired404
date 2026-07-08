@@ -13,6 +13,7 @@ classifiers = [
     "Framework :: Plone",
     "Framework :: Plone :: 6.0",
     "Framework :: Plone :: 6.1",
+    "Framework :: Plone :: 6.2",
     "Framework :: Plone :: Addon",
     "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
     "Operating System :: OS Independent",
@@ -21,8 +22,9 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
-dependencies = ["Products.CMFPlone", "plone.api", "plone.restapi"]
+dependencies = ["Products.CMFPlone", "plone.api"]
 
 [project.optional-dependencies]
 test = [
